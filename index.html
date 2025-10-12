@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PizzaChicknCrust | PCnC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+       <span style="position:relative; display:inline-block;">
+        <span style="position:absolute; left:0.1em; top:-1.1em; font-size:1.1em;">🍕</span>
+        <p style="color: green">P<span style="color: green;">C</span>nC</p>
+      <span style="font-size:0.68em;color: red;font-family:Script MT Bold;">
+            Pizza 
+        Chick 'n Crust
+      </span>
+    </div>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#orders">Orders</a></li>
+      <li><a href="#cart" id="cart-link" style="position:relative;">
+        <span style="font-size:1.5em;">🛒</span>
+        <span id="cart-count" style="background:#fc515b;color:#fff;border-radius:50%;padding:2px 8px;font-size:0.9em;position:absolute;top:-8px;right:-18px;min-width:22px;text-align:center;display:none;">0</span>
+        Cart
+      </a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="vilan">
+      <video autoplay muted loop playsinline id="background-video">
+        <source src="28000_3aa009aee6516869d306b37566b29449.mp4" type="video/mp4" />
+      </video>
+      <div class="content">
+        <h1 style="color:red;">Welcome to PizzaChick'nCrust</h1>
+        <p><em><strong>🍕Where every bite counts🍗🍴</strong></em></p>
+        <p><em><strong>Pizzeria de Pizza</strong></em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="menu">
+    <h2>🍴 Our Menu</h2>
+    <div class="grid">
+      <!-- Pizzas -->
+      <div class="card">
+        <h3>Chicken Barbecue</h3>
+        <p>Chicken & Cheese</p>
+      </div>
+      <div class="card">
+        <h3>Chicken Tikka</h3>
+        <p>Chicken & Cheese</p>
+      </div>
+      <div class="card">
+        <h3>Barbecue Steak</h3>
+        <p>Steak & Cheese</p>
+      </div>
+      <div class="card">
+        <h3>Hawaiian</h3>
+        <p>Pineapple, Macon & Cheese</p>
+      </div>
+      <div class="card">
+        <h3>Borewoers Pizza</h3>
+        <p>Barbecue Steak & Cheese</p>
+      </div>
+      <div class="card">
+        <h3>Chicken PeriPeri</h3>
+        <p>Chicken & Cheese</p>
+      </div>
+      <div class="card">
+        <h3>Pizza Pie</h3>
+        <p>Cheese & Tomato</p>
+        <p>Cheese and veg</p>
+      </div>  
+      <div class="card">
+        <h3>Pizza Veg</h3>
+        <p>Mushrooms, Onions, Peppers & Olives</p>
+      </div>  
+      </div>
+    </div>
+    <h2 style="margin-top:40px;">🍗 Chicken & Sides</h2>
+    <div class="grid">
+      <div class="card"><h3>Chicken & Fries (1pc)</h3><p class="price">300 Ksh</p></div>
+      <div class="card"><h3>Chicken & Fries (2pcs)</h3><p class="price">370 Ksh</p></div>
+      <div class="card"><h3>Chicken & Fries (3pcs)</h3><p class="price">580 Ksh</p></div>
+      <div class="card"><h3>Fries</h3><p class="price">150 Ksh / Spiced 170 Ksh</p></div>
+      <div class="card"><h3>Chips Masala</h3><p class="price">200 Ksh</p></div>
+      <div class="card"><h3>Bhajia</h3><p class="price">180 Ksh</p></div>
+    </div>
+
+    <h2 style="margin-top:40px;">🍕 Pizza Sizes</h2>
+    <div class="grid">
+      <div class="card"><h3>Regular</h3><p class="price">600 Ksh</p></div>
+      <div class="card"><h3>Medium</h3><p class="price">1000 Ksh</p></div>
+      <div class="card"><h3>Large</h3><p class="price">1200 Ksh</p></div>
+      <div class="card"><h3>Extra Large</h3><p class="price">1500 Ksh</p></div>
+    </div>
+  </section>
+
+  <!-- IMAGES -->
+  <section class="vibrant-highlight">
+    <div class="vibrant-overlay"></div>
+    <div class="vibrant-content">
+      <h2 style="margin-top:40px; font-size:2em; color: darkred; text-shadow:0 2px 12px #FC515B44; letter-spacing:1px;"><strong>🍽️ Our Categories</strong></h2>
+      <div class="offers-banner">
+        <span class="offers-title">🔥 Unmissable Tuesday's & Thursdays Offers! 🔥</span>
+        <span class="offers-desc">
+          <span style="font-size:1.3em;">✨ Every Tuesday's & Thursday, unlock <b>exclusive deals</b> on your favorite dishes! ✨</span><br>
+          <span style="display:inline-block; margin:8px 0; animation:popIn 1.2s cubic-bezier(.23,1.01,.32,1) both;">Follow us for <span style="color:#fc515b;">surprise drops</span> & <span style="color:#43e97b;">secret menu items</span> on TikTok & Instagram!</span>
+        </span>
+        <div class="offers-social">
+          <a href="https://www.tiktok.com/@pizzachickncrust?_t=ZM-90F8PZjT3LY&_r=1" target="_blank" class="offers-link">🎬 TikTok Dishes</a>
+          <a href="https://www.instagram.com/pizzachickncrust?igsh=Mnk5c2xhYzZwN3Jn" target="_blank" class="offers-link">📸 Instagram Specials</a>
+        </div>
+        <div class="carousel-container">
+          <div class="carousel-slides">
+            <div class="carousel-slide"><img src="Delicious Pizza.jpg" alt="Stuffed Crust Pizza"><div class="carousel-caption">Stuffed Crust Pizza</div></div>
+            <div class="carousel-slide"><img src="Poulet 🍗.jpg" alt="Spicy Fried Chicken"><div class="carousel-caption">Spicy Fried Chicken</div></div>
+            <div class="carousel-slide"><img src="Fries.jpg" alt="Loaded Cheese Fries"><div class="carousel-caption">Loaded Cheese Fries</div></div>
+            <div class="carousel-slide"><img src="Delicious Kenyan Bhajias [+ Video].jpg" alt="Masala Bhajia"><div class="carousel-caption">Masala Bhajia</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="image-grid">
+        <div class="image-card">
+          <img src="Delicious Pizza.jpg" alt="Pizza Image">
+          <div class="image-label">🍕 Pizza</div>
+        </div>
+        <div class="image-card">
+          <img src="Poulet 🍗.jpg" alt="Chicken Image">
+          <div class="image-label">🍗 Chicken</div>
+        </div>
+        <div class="image-card">
+          <img src="Fries.jpg" alt="Fries Image">
+          <div class="image-label">🍟 Fries</div>
+        </div>
+        <div class="image-card">
+          <img src="Delicious Kenyan Bhajias [+ Video].jpg" alt="Bhajia image">
+          <div class="image-label">🥔 Bhajia</div>
+        </div>
+      </div>
+      <a href="#orders" class="call-order-btn" style="margin-top:24px;">Order Now 🍽️</a>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="location">
+    <h2>📍 Find Us</h2>
+    <p>NDICHU CONTAINER, ROOM 7</p>
+    <p>Free Delivery Within USIU 🚴</p>
+  </section>
+
+  <!-- ORDER SECTION -->
+  <section id="orders" class="menu">
+    <div class="order-section-modern">
+      <h2 class="order-title">🛒 Place Your Order</h2>
+      <form id="orderForm" class="vibrant-order-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" required placeholder="e.g. 0725 484 595" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="location">Delivery Location</label>
+          <input type="text" id="locationInput" name="location" required placeholder="e.g. USIU Hostel, Room 12" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="item">Item</label>
+            <select id="item" name="item" required>
+              <option value="">Select a dish</option>
+              <option value="Chicken Barbecue">Chicken Barbecue</option>
+              <option value="Chicken Tikka">Chicken Tikka</option>
+              <option value="Barbecue Steak">Barbecue Steak</option>
+              <option value="Hawaiian">Hawaiian</option>
+              <option value="Borewoers Pizza">Borewoers Pizza</option>
+              <option value="Chicken PeriPeri">Chicken PeriPeri</option>
+              <option value="Chicken & Fries (1pc)">Chicken & Fries (1pc)</option>
+              <option value="Chicken & Fries (2pcs)">Chicken & Fries (2pcs)</option>
+              <option value="Chicken & Fries (3pcs)">Chicken & Fries (3pcs)</option>
+              <option value="Fries">Fries</option>
+              <option value="Chips Masala">Chips Masala</option>
+              <option value="Bhajia">Bhajia</option>
+              <option value="Regular Pizza">Regular Pizza</option>
+              <option value="Medium Pizza">Medium Pizza</option>
+              <option value="Large Pizza">Large Pizza</option>
+              <option value="Extra Large Pizza">Extra Large Pizza</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="20" required value="1" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="notes">Special Instructions</label>
+          <textarea id="notes" name="notes" placeholder="Any extra instructions? (optional)"></textarea>
+        </div>
+        <button type="submit" class="call-order-btn">➕ Add to Cart</button>
+      </form>
+
+      <!-- CART SECTION -->
+      <div class="cart-section">
+        <button id="open-cart-btn" class="unique-cart-btn">🛒 View Cart</button>
+        <div id="cart-modal" class="cart-modal">
+          <div class="cart-modal-content">
+            <span class="cart-modal-close" id="cart-modal-close">&times;</span>
+            <h2>🛍️ Your Cart</h2>
+            <div id="cart-items-list"></div>
+            <div><strong>Total: <span id="cart-total">0 Ksh</span></strong></div>
+            <button id="cart-checkout-btn" class="call-order-btn" style="margin-top:12px;">✅ Checkout & Send to WhatsApp</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="orderStatus" class="order-status"></div>
+    </div>
+
+    <script>
+      const cart = [];
+      const cartModal = document.getElementById("cart-modal");
+      const cartLink = document.getElementById("cart-link");
+      const cartClose = document.getElementById("cart-modal-close");
+      const cartCount = document.getElementById("cart-count");
+      const cartItemsList = document.getElementById("cart-items-list");
+      const cartTotal = document.getElementById("cart-total");
+      const cartCheckoutBtn = document.getElementById("cart-checkout-btn");
+
+      function updateCartCount() {
+        cartCount.textContent = cart.length;
+        cartCount.style.display = cart.length > 0 ? "inline-block" : "none";
+      }
+
+      function getItemPrice(item) {
+        const prices = {
+          "Chicken Barbecue": 650, "Chicken Tikka": 650, "Barbecue Steak": 650,
+          "Hawaiian": 650, "Borewoers Pizza": 650, "Chicken PeriPeri": 650,
+          "Chicken & Fries (1pc)": 300, "Chicken & Fries (2pcs)": 370,
+          "Chicken & Fries (3pcs)": 580, "Fries": 150, "Chips Masala": 200,
+          "Bhajia": 180, "Regular Pizza": 650, "Medium Pizza": 1000,
+          "Large Pizza": 1200, "Extra Large Pizza": 1500,
+        };
+        return prices[item] || 0;
+      }
+
+      function updateCartModal() {
+        cartItemsList.innerHTML = "";
+        let total = 0;
+        if (cart.length === 0) {
+          cartItemsList.innerHTML = "<p>Your cart is empty.</p>";
+        } else {
+          cart.forEach((item, idx) => {
+            const price = getItemPrice(item.item) * item.quantity;
+            total += price;
+            cartItemsList.innerHTML += `
+              <div class="cart-item-row">
+                <span>${item.item}</span>
+                <input type="number" min="1" value="${item.quantity}" data-idx="${idx}" class="cart-item-qty" style="width:45px;">
+                <button class="cart-item-remove" data-idx="${idx}">❌</button>
+              </div>`;
+          });
+        }
+        cartTotal.textContent = total + " Ksh";
+      }
+
+      cartLink.onclick = (e) => { e.preventDefault(); cartModal.style.display = "block"; updateCartModal(); };
+      document.getElementById("open-cart-btn").onclick = () => { cartModal.style.display = "block"; updateCartModal(); };
+      cartClose.onclick = () => (cartModal.style.display = "none");
+      window.onclick = (e) => { if (e.target === cartModal) cartModal.style.display = "none"; };
+
+      document.getElementById("orderForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const item = document.getElementById("item").value;
+        const quantity = Number(document.getElementById("quantity").value);
+        const notes = document.getElementById("notes").value;
+        if (!item || quantity < 1) return;
+        const existing = cart.find((i) => i.item === item && i.notes === notes);
+        if (existing) existing.quantity += quantity;
+        else cart.push({ item, quantity, notes });
+        updateCartCount();
+        updateCartModal();
+        document.getElementById("orderForm").reset();
+        document.getElementById("orderStatus").textContent = "✅ Added to cart!";
+      });
+
+      cartItemsList.addEventListener("input", (e) => {
+        if (e.target.classList.contains("cart-item-qty")) {
+          const idx = e.target.getAttribute("data-idx");
+          cart[idx].quantity = Number(e.target.value);
+          updateCartModal();
+          updateCartCount();
+        }
+      });
+
+      cartItemsList.addEventListener("click", (e) => {
+        if (e.target.classList.contains("cart-item-remove")) {
+          const idx = e.target.getAttribute("data-idx");
+          cart.splice(idx, 1);
+          updateCartModal();
+          updateCartCount();
+        }
+      });
+
+      cartCheckoutBtn.onclick = function () {
+        if (cart.length === 0) return alert("Your cart is empty!");
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const location = document.getElementById("locationInput").value.trim();
+        if (!name || !phone || !location) return alert("Please fill in name, phone, and location!");
+        let message = `🍕 *New Order from ${name}*%0A📞 ${phone}%0A📍 Location: ${location}%0A%0A`;
+        cart.forEach((item, i) => {
+          message += `${i + 1}. ${item.item} x${item.quantity}`;
+          if (item.notes) message += ` (${item.notes})`;
+          message += `%0A`;
+        });
+        let total = cart.reduce((sum, i) => sum + getItemPrice(i.item) * i.quantity, 0);
+        message += `%0ATotal: ${total} Ksh%0A✅ Ready for delivery!`;
+        const whatsappNumber = "254725484595";
+        const waUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+        window.open(waUrl, "_blank");
+        cart.length = 0;
+        updateCartModal();
+        updateCartCount();
+        document.getElementById("orderStatus").textContent = "📲 Order sent via WhatsApp!";
+        cartModal.style.display = "none";
+      };
+    </script>
+
+  </section>
+  <section id="reviews" class="reviews-section">
+  <h2 class="reviews-title">💬 What Our Customers Say</h2>
+  <p class="reviews-subtitle">Your satisfaction is our secret ingredient ✨</p>
+
+  <div class="reviews-grid">
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐<span class="half">★</span>
+      </div>
+      <p class="review-text">“The pizza crust is perfection! Crispy outside, fluffy inside — definitely my favorite spot near USIU.”</p>
+      <h4 class="review-name">— Sarah W.</h4>
+    </div>
+
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“Fast delivery and everything still hot and fresh. The chicken tikka is a 10/10 🔥🔥”</p>
+      <h4 class="review-name">— Mike O.</h4>
+    </div>
+
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐<span class="half">★</span>
+      </div>
+      <p class="review-text">“I love their bhajia! Crunchy and flavorful. Great prices too. Definitely recommending to friends.”</p>
+      <h4 class="review-name">— Aisha K.</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“🔥The best food ive ever tasted in Africa, its trully a place to be🔥”</p>
+      <h4 class="review-name">— Sharry</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“Wow, nice and fast service handling. Worth it”</p>
+      <h4 class="review-name">— Fitz</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“🔥Best delivery time🔥”</p>
+      <h4 class="review-name">— Maly</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“Wow, the chicken barbecue is the best ive evre eaten in Africa”</p>
+      <h4 class="review-name">— Byran</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“Best food ive ever taken, its worth it🔥”</p>
+      <h4 class="review-name">— Ashley</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“Wow, best french fries and chicken, munchy and crucchy”</p>
+      <h4 class="review-name">— Sharons</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“Wow, pizza chick 'n crust is a place to be🔥”</p>
+      <h4 class="review-name">— Tyrone</h4>
+    </div>
+    <div class="review-card hidden">
+      <div class="review-stars">
+        ⭐⭐⭐⭐
+      </div>
+      <p class="review-text">“Fast delivery and everything still hot and fresh. The chicken tikka is a 10/10 🔥🔥”</p>
+      <h4 class="review-name">— Mike O.</h4>
+    </div>
+    <div class="1term"><a href="www.reviews.com" target="_blank">More Reviews</a> </div>
+  </div>
+</section>
+<div class="fade=merge"></div>
+
+  
+<!-- SOCIAL MEDIA -->
+<div style="width:100%;background:linear-gradient(90deg,#F05F73,#FC515B,#562731);padding:32px 0 24px 0;margin-top:32px;">
+  <div style="display:flex;flex-direction:column;align-items:center;gap:18px;">
+    <h3 style="color:#fff;font-size:1.3em;letter-spacing:1px;text-shadow:0 2px 12px #56273188;">Find us on</h3>
+    <div style="display:flex;gap:32px;">
+      <a href="https://www.tiktok.com/@pizzachickncrust?_t=ZM-90F8PZjT3LY&_r=1" target="_blank" style="text-decoration:none;">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/tiktok.svg" alt="TikTok" style="width:36px;height:36px;vertical-align:middle;filter:drop-shadow(0 2px 8px #f05f7344);background:#fff;border-radius:50%;padding:6px;">
+      </a>
+      <a href="https://www.instagram.com/pizzachickncrust?igsh=Mnk5c2xhYzZwN3Jn" target="_blank" style="text-decoration:none;">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" style="width:36px;height:36px;vertical-align:middle;filter:drop-shadow(0 2px 8px #fc515b44);background:#fff;border-radius:50%;padding:6px;">
+      </a>
+      <a href="https://wa.me/254794440866" target="_blank" style="text-decoration:none;">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp" style="width:36px;height:36px;vertical-align:middle;filter:drop-shadow(0 2px 8px #43e97b44);background:#fff;border-radius:50%;padding:6px;">
+      </a>
+    </div>
+  </div>
+</div>
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 PizzaChick'nCrust. All rights reserved.</p>
+    <p style="font-size:0.9em;color:#FC515B;"><em><strong>!Home For Pizza Chicken And Fries!</strong></em></p>
+  </footer>
+  <script>
+  // 🌈 Scroll Reveal for Reviews
+  const revealElements = document.querySelectorAll('.review-card');
+
+  function handleScrollReveal() {
+    const triggerBottom = window.innerHeight * 0.85;
+    revealElements.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < triggerBottom) {
+        el.classList.add('show');
+        el.classList.remove('hidden');
+      } else {
+        el.classList.add('hidden');
+        el.classList.remove('show');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', handleScrollReveal);
+  window.addEventListener('load', handleScrollReveal);
+</script>
+<!-- 🌈 Floating About Tab -->
+<div class="about-tab">
+  <div class="hamburger" id="about-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</div>
+
+<!-- 🌟 Background Overlay -->
+<div class="about-overlay" id="about-overlay"></div>
+
+<!-- 🚪 Sliding About Panel -->
+<div class="about-panel" id="about-panel">
+  <div class="about-content">
+    <h2>🍕 About PizzaChick’nCrust</h2>
+    <p><strong>Founded:</strong> 2000</p>
+    <p><strong>Owners:</strong> Directors Josephat Muhia & Mary R.G </p>
+    <p>
+      Welcome to <strong>Pizza Chick 'n Crust,</strong> <em>Pizzeria de pizza</em> — a place where flavor meets family.  
+      Founded in 2000, our mission has always been to serve wholesome, high-quality meals  
+      made with passion, prayer, and love 🙏.
+    </p>
+    <p>
+      Every cuisine and delicacy that is pizza, chicken, fries and bhajia are crafted fresh daily using the best local ingredients,  
+      prepared with heart, and delivered with care.
+    </p>
+    <p>
+      ❤️ <em>Trusted by students, families, and food lovers across Nairobi.</em><br>
+      🕒 <strong>Open:</strong> Monday–Sunday, 9:00am–10:00pm<br>
+      📞 <strong>Contact:</strong> +254 725 484 595
+          <strong>Email:</strong>pizzachickncrust@gmail.com
+    </p>
+    <p class="about-quote">
+      “More than just a restaurant — it’s a community built on faith, flavor, and family.” 🍗✨
+    </p>
+  </div>
+</div>
+
+<!-- ⚙️ JavaScript -->
+<script>
+  // 🍕 Sliding About Panel with Overlay
+  const aboutToggle = document.getElementById("about-toggle");
+  const aboutPanel = document.getElementById("about-panel");
+  const aboutOverlay = document.getElementById("about-overlay");
+
+  aboutToggle.addEventListener("click", () => {
+    aboutToggle.classList.toggle("open");
+    aboutPanel.classList.toggle("show");
+    aboutOverlay.classList.toggle("visible");
+  });
+
+  // Click outside to close
+  aboutOverlay.addEventListener("click", () => {
+    aboutToggle.classList.remove("open");
+    aboutPanel.classList.remove("show");
+    aboutOverlay.classList.remove("visible");
+  });
+</script>
+</body>
+</html>
